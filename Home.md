@@ -6,7 +6,6 @@ Welcome to the formeleins wiki
 
 // Vektor "Fahrernamen"
 
-{"HAM","Louis Hamilton"}
-
+{"HAM","Louis Hamilton"}. 
 ... // nächste Fahrer
 
