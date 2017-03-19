@@ -12,6 +12,8 @@ Welcome to the formeleins wiki
 
 ## Rennen Informationen
 
+Rennen Nummer
+
 Nummer der Season
 
 Name des Rennens
@@ -19,6 +21,8 @@ Name des Rennens
 Ort
 
 ## Fahrer Zeiten
+
+Rennen Nummer
 
 Fahrerkürzel
 
